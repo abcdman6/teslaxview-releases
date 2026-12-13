@@ -24,5 +24,4 @@ TeslaXView 0.8.6부터는 앱이 켜질 때 이 저장소의 **최신 릴리즈*
 
 ## 서명
 
-모든 APK는 `signing/teslaxview-debug.keystore`로 서명합니다(인증서 SHA-256 `72b8970a…6af12`).
-같은 키로만 덮어 설치(업데이트)할 수 있습니다.
+모든 APK는 `signing/teslaxview-debug.keystore`로 서명합니다.
