@@ -1,7 +1,7 @@
 # TeslaXView 공식 배포 저장소
 
 TeslaXView(테슬라 브라우저용 폰 화면 전송 앱, `com.teslaxview.app`)의 **공개 APK 배포** 저장소입니다.
-소스 코드는 비공개 저장소(`abcdman6/TeslaXView`)에 있습니다.
+소스 코드는 (`abcdman6/TeslaXView`) 저장소에 있습니다.
 
 ## 설치
 
